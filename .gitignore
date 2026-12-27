@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Local configuration and secrets
+.env
+config_local.py
+secrets.py
+
+# Personal biometric data and generated records
+faces/*
+!faces/.gitkeep
+*.csv
+*.log
+
+# Editor/system files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
